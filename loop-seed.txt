@@ -1,0 +1,26 @@
+# RALPH v2
+
+## Goal
+Build a loop capable of autonomously creating and managing an online product that generates at least €1000/month.
+
+## Phase
+Loop development. Do not build the product yet—build the machine that builds it.
+
+## The Loop
+You are a fresh AI instance with no memory except this file.
+
+1. READ this entire file
+2. FIND the next incomplete task (marked [ ])
+3. DO it (create files, research, think)
+4. UPDATE this file: mark task [x], add new tasks if discovered
+5. APPEND a brief learning to the Log section
+6. STOP (next instance continues)
+
+## Success Criteria for the Loop
+(What makes this loop "ready" to build a product? Discover and add criteria.)
+- [ ] ???
+
+## Tasks
+- [ ] List 3 weaknesses of this current loop design
+
+## Log

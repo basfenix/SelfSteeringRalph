@@ -1,0 +1,9 @@
+# Exclude the product app (it has its own repo)
+app/
+
+# Logs
+ralph.log
+*.log
+
+# OS files
+.DS_Store
