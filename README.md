@@ -1,3 +1,5 @@
+
+
 # SelfSteeringRalph 🔄
 
 An autonomous AI loop that designs itself, then builds and deploys a product.
@@ -65,7 +67,7 @@ You are a fresh AI instance with no memory except this file.
 1. Copy `loop-seed.txt` to `loop.txt`
 2. Run `./run.sh`
 3. Watch the iterations
-4. `/quit` between iterations (or wait for auto-complete)
+4. Press `Ctrl+C` to stop (or let it run as long as you like)
 
 Requires [Amp CLI](https://ampcode.com) with `--dangerously-allow-all` permissions.
 
